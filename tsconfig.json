@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    /* --- Module & Target --- */
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+    
+    /* --- Struktur Proyek --- */
+    "rootDir": "./src",
+    "outDir": "./dist",
+    
+    /* --- Output & Debugging --- */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    
+    /* --- Aturan Keketatan (Best Practice) --- */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    
+    /* --- Interop & Lain-lain --- */
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "verbatimModuleSyntax": false,
+    "moduleDetection": "force"
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
